@@ -1,0 +1,1 @@
+module.exports = { content: ["./src/pages/**/*.{js,ts,jsx,tsx,mdx}", "./src/components/**/*.{js,ts,jsx,tsx,mdx}", "./src/app/**/*.{js,ts,jsx,tsx,mdx}"], theme: { extend: { colors: { "ocean-deep": "#0C4A6E", "ocean-turquoise": "#0EA5E9", "ocean-light": "#E0F2FE" }, fontFamily: { "sans": ["Inter", "system-ui", "sans-serif"] } } }, plugins: [] }
